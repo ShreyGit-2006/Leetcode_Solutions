@@ -527,4 +527,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/ShreyGit-2006/Leetcode_Solutions/tree/master/0881-boats-to-save-people) |
+## Database
+|  |
+| ------- |
+| [0176-second-highest-salary](https://github.com/ShreyGit-2006/Leetcode_Solutions/tree/master/0176-second-highest-salary) |
 <!---LeetCode Topics End-->
