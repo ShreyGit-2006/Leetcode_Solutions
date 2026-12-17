@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/ShreyGit-2006/Leetcode_Solutions/tree/master/0518-coin-change-ii) |
 | [0746-min-cost-climbing-stairs](https://github.com/ShreyGit-2006/Leetcode_Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/ShreyGit-2006/Leetcode_Solutions/tree/master/1137-n-th-tribonacci-number) |
+| [1143-longest-common-subsequence](https://github.com/ShreyGit-2006/Leetcode_Solutions/tree/master/1143-longest-common-subsequence) |
 ## Number Theory
 |  |
 | ------- |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/ShreyGit-2006/Leetcode_Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0709-to-lower-case](https://github.com/ShreyGit-2006/Leetcode_Solutions/tree/master/0709-to-lower-case) |
 | [0831-masking-personal-information](https://github.com/ShreyGit-2006/Leetcode_Solutions/tree/master/0831-masking-personal-information) |
+| [1143-longest-common-subsequence](https://github.com/ShreyGit-2006/Leetcode_Solutions/tree/master/1143-longest-common-subsequence) |
 | [2785-sort-vowels-in-a-string](https://github.com/ShreyGit-2006/Leetcode_Solutions/tree/master/2785-sort-vowels-in-a-string) |
 ## Divide and Conquer
 |  |
@@ -577,4 +579,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0518-coin-change-ii](https://github.com/ShreyGit-2006/Leetcode_Solutions/tree/master/0518-coin-change-ii) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/ShreyGit-2006/Leetcode_Solutions/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
